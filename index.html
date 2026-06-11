@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Vikas Kumar Roy — Java Backend Developer with 3+ years building REST APIs, microservices, and enterprise systems with Spring Boot, Hibernate, Docker." />
+  <meta name="keywords" content="Java Developer, Spring Boot, Backend Developer, Microservices, REST API, Hibernate, PostgreSQL, Docker" />
+  <meta name="author" content="Vikas Kumar Roy" />
+  <meta property="og:title" content="Vikas Kumar Roy | Java Backend Developer" />
+  <meta property="og:description" content="Backend Engineer specializing in Java, Spring Boot, Microservices, and cloud-native development." />
+  <meta property="og:type" content="website" />
+  <title>Vikas Kumar Roy | Java Backend Developer</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts: JetBrains Mono + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <!-- Logo / Brand -->
+      <a href="#home" class="nav-logo" aria-label="Home">
+        <span class="logo-bracket">&lt;</span>VK<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Dark/Light Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero" aria-label="Introduction">
+    <!-- Subtle animated code-rain canvas backdrop -->
+    <canvas id="codeCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content reveal">
+      <p class="hero-greeting">// Hello, World! I'm</p>
+      <h1 class="hero-name">Vikas Kumar Roy<span class="accent">.</span></h1>
+
+      <!-- Typewriter effect container -->
+      <div class="hero-title-wrap">
+        <span class="hero-title-prefix">&gt; </span>
+        <span class="typewriter" id="typewriter" aria-label="Java Backend Developer"></span>
+        <span class="cursor" aria-hidden="true">|</span>
+      </div>
+
+      <p class="hero-summary">
+        3+ years building <strong>REST APIs</strong> &amp; enterprise systems with
+        <strong>Java · Spring Boot · Hibernate</strong> · Microservices · Docker &amp; CI/CD.
+        Worked across <strong>fintech</strong>, <strong>logistics</strong>, and <strong>hospitality</strong> domains.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta">
+        <!-- ✏️ CUSTOMIZE: Update href to your actual resume file path -->
+        <a href="Vikas_Resume.pdf" download class="btn btn-primary">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+
+      <!-- Quick stats -->
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Exp.</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Domains</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Technologies</span></div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <a href="#about" class="scroll-hint" aria-label="Scroll to about section">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// about_me.java</span>
+        <h2 id="about-heading" class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Avatar / Visual side -->
+        <div class="about-visual reveal">
+          <div class="avatar-frame">
+            <div class="avatar-inner">
+              <!-- ✏️ CUSTOMIZE: Replace with <img src="your-photo.jpg" alt="Vikas Kumar Roy"> -->
+              <div class="avatar-placeholder" aria-label="Vikas Kumar Roy avatar">
+                <span class="avatar-initials">VKR</span>
+              </div>
+            </div>
+            <!-- Floating tech tags -->
+            <span class="float-tag tag-java">Java</span>
+            <span class="float-tag tag-spring">Spring Boot</span>
+            <span class="float-tag tag-docker">Microservices</span>            
+            <!-- <span class="float-tag tag-hibernate">Hibernate</span> -->
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about-text reveal">
+          <p class="about-intro">
+            I'm a <strong>Backend Software Engineer</strong> with 3+ years of experience
+            designing and shipping robust APIs and enterprise-grade systems.
+          </p>
+          <p>
+            My journey spans three distinct domains — <strong>Trade Finance (Banking)</strong>,
+            <strong>Logistics Management</strong>, and <strong>Hotel Booking</strong> — giving
+            me a broad perspective on real-world backend challenges.
+          </p>
+          <p>
+            I'm comfortable reading BRD/FSD documents, translating complex business requirements
+            into clean backend logic, and collaborating across QA, product, and DevOps teams in
+            Agile environments.
+          </p>
+          <p>
+            Passionate about <strong>microservices architecture</strong>, distributed systems,
+            cloud-native development, and continuous improvement of both code quality and
+            delivery speed.
+          </p>
+
+          <!-- Quick Info Grid -->
+          <ul class="about-info-grid" role="list">
+            <li><i class="fa-solid fa-location-dot"></i> Noida, Uttar Pradesh, India</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> B.Tech — Sandip University (CGPA 8.05)</li>
+            <li><i class="fa-solid fa-briefcase"></i> Open to Senior Backend / SDE-2 Roles</li>
+            <li><i class="fa-solid fa-envelope"></i> vikasroy75638@gmail.com</li>
+          </ul>
+
+          <div class="about-cta-row">
+            <a href="#skills" class="btn btn-primary btn-sm">View Skills</a>
+            <a href="#contact" class="btn btn-ghost btn-sm">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// tech_stack.config</span>
+        <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Backend -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-server skill-icon"></i>
+            <h3>Backend</h3>
+          </div>
+          <ul class="skill-list" role="list">
+            <li class="skill-item">
+              <span class="skill-name">Java</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="92"></div></div>
+              <span class="skill-pct">92%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Spring Boot</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
+              <span class="skill-pct">88%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Spring MVC</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="82"></div></div>
+              <span class="skill-pct">82%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Hibernate / JPA</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Spring Security</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="78"></div></div>
+              <span class="skill-pct">78%</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Microservices -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-cubes skill-icon"></i>
+            <h3>Microservices</h3>
+          </div>
+          <ul class="skill-list" role="list">
+            <li class="skill-item">
+              <span class="skill-name">REST APIs</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div>
+              <span class="skill-pct">90%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Eureka</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="60"></div></div>
+              <span class="skill-pct">60%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Feign Client</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="55"></div></div>
+              <span class="skill-pct">55%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">API Gateway</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Swagger / OpenAPI</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-database skill-icon"></i>
+            <h3>Databases</h3>
+          </div>
+          <ul class="skill-list" role="list">
+            <li class="skill-item">
+              <span class="skill-name">PostgreSQL</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="54"></div></div>
+              <span class="skill-pct">54%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">MySQL</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="82"></div></div>
+              <span class="skill-pct">82%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Oracle DB</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Query Optimization</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+              <span class="skill-pct">75%</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- DevOps & Tools -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-brands fa-docker skill-icon"></i>
+            <h3>DevOps &amp; Tools</h3>
+          </div>
+          <ul class="skill-list" role="list">
+            <li class="skill-item">
+              <span class="skill-name">Docker</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="45"></div></div>
+              <span class="skill-pct">45%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Kubernetes</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="30"></div></div>
+              <span class="skill-pct">30%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Git / GitHub Actions</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Maven</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="82"></div></div>
+              <span class="skill-pct">82%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Postman</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
+              <span class="skill-pct">88%</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Testing -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-flask skill-icon"></i>
+            <h3>Testing</h3>
+          </div>
+          <ul class="skill-list" role="list">
+            <li class="skill-item">
+              <span class="skill-name">Functional Testing</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div>
+              <span class="skill-pct">65%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Regression Testing </span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="50"></div></div>
+              <span class="skill-pct">50%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Spring Batch</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div>
+              <span class="skill-pct">65%</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Messaging & Practices -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-arrows-rotate skill-icon"></i>
+            <h3>Messaging &amp; Practices</h3>
+          </div>
+          <ul class="skill-list" role="list">
+            <li class="skill-item">
+              <span class="skill-name">Apache Kafka</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="45"></div></div>
+              <span class="skill-pct">45%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">RBAC / Security</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="78"></div></div>
+              <span class="skill-pct">78%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Agile / Scrum</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">AWS Lambda</span>
+              <div class="skill-bar-wrap"><div class="skill-bar" data-width="0"></div></div>
+              <span class="skill-pct">0%</span>
+            </li>
+          </ul>
+        </div>
+
+      </div><!-- /.skills-grid -->
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience" class="section" aria-labelledby="exp-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// work_history.log</span>
+        <h2 id="exp-heading" class="section-title">Experience</h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Job 1 — Workfall -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Software Developer</h3>
+                <p class="tl-company"><i class="fa-solid fa-building"></i> Workfall &mdash; Singapore (Remote)</p>
+              </div>
+              <span class="tl-date"><i class="fa-regular fa-calendar"></i> Jul 2025 – Dec 2025</span>
+            </div>
+            <ul class="tl-points" role="list">
+              <li>Built and containerized REST APIs for core logistics microservices — Purchase Order, Payment, Invoice, Delivery Order — using Spring Boot &amp; Hibernate/JPA within a Docker-based distributed architecture.</li>
+              <li>Automated CI/CD pipelines with GitHub Actions for continuous integration and deployment.</li>
+              <li>Implemented centralized request validation and global exception handling ensuring consistent API responses across all service endpoints.</li>
+              <li>Developed backend business logic for logistics workflows including data persistence, validations, and module-level integrations.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Spring Boot</span><span class="tag">Hibernate/JPA</span>
+              <span class="tag">Docker</span><span class="tag">Microservices</span>
+              <span class="tag">CI/CD</span><span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 2 — Newgen -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Software Engineer</h3>
+                <p class="tl-company"><i class="fa-solid fa-building"></i> Newgen Software Technologies — Noida, India</p>
+              </div>
+              <span class="tl-date"><i class="fa-regular fa-calendar"></i> Jun 2023 – Apr 2025</span>
+            </div>
+            <ul class="tl-points" role="list">
+              <li>Developed and maintained REST APIs for Export Bills &amp; Export LC application, supporting full financial transaction lifecycle — lodgement, amendment, acceptance, advisory, and settlement.</li>
+              <li>Implemented Role-Based Access Control (RBAC) using Spring Security, enforcing granular data access policies across user roles in a banking platform.</li>
+              <li>Translated BRD/FSD business requirements directly into backend logic, reducing feedback loops with the product team.</li>
+              <li>Collaborated with QA and product teams during integration testing and UAT phases, contributing to on-time feature releases.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Java</span><span class="tag">Spring Boot</span>
+              <span class="tag">Spring Security</span><span class="tag">RBAC</span>
+              <span class="tag">Oracle DB</span><span class="tag">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 3 — TechnoJade -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Associate Software Developer</h3>
+                <p class="tl-company"><i class="fa-solid fa-building"></i> TechnoJade Solutions Pvt. Ltd. — Noida, India</p>
+              </div>
+              <span class="tl-date"><i class="fa-regular fa-calendar"></i> Oct 2022 – Jun 2023</span>
+            </div>
+            <ul class="tl-points" role="list">
+              <li>Built backend modules and REST APIs using Java, Spring Boot, and Hibernate/JPA supporting frontend integration for client-facing hotel booking applications.</li>
+              <li>Identified and resolved MySQL query inefficiencies, improving application stability and response times.</li>
+              <li>Delivered hotel booking, management, and admin modules enabling users to search, reserve, and manage rooms efficiently.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Java</span><span class="tag">Spring Boot</span>
+              <span class="tag">Hibernate/JPA</span><span class="tag">MySQL</span>
+              <span class="tag">Query Optimization</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.timeline -->
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section section-alt" aria-labelledby="proj-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// projects.showcase</span>
+        <h2 id="proj-heading" class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Logistics Management Platform -->
+        <article class="project-card reveal" aria-label="Logistics Management Platform project">
+          <div class="project-card-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-truck-fast project-icon"></i>
+            </div>
+            <div class="project-links">
+              <!-- ✏️ CUSTOMIZE: Add your actual repo / live links -->
+              <a href="#" class="project-link-btn" aria-label="GitHub repository" title="Privacy Concern">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Logistics Management Platform</h3>
+          <p class="project-company"><i class="fa-solid fa-building-columns"></i> Doxa Logistic Vietnam · Workfall</p>
+          <p class="project-desc">
+            A distributed logistics platform used to streamline shipment and order processing. Supports Purchase Orders, Delivery Orders, Invoices, Claims, and Payment management — enabling efficient tracking and execution of logistics operations across a microservice architecture.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li>Containerized REST APIs deployed via Docker &amp; CI/CD</li>
+            <li>Centralized validation &amp; global exception handling</li>
+            <li>Multi-module microservices integration</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span>
+            <span class="tag">Hibernate/JPA</span><span class="tag">PostgreSQL</span>
+            <span class="tag">Docker</span><span class="tag">CI/CD</span>
+          </div>
+        </article>
+
+        <!-- Project 2: Export Bills & Export LC -->
+        <article class="project-card reveal" aria-label="Export Bills and Export LC project">
+          <div class="project-card-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-landmark project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-btn" aria-label="GitHub repository" title=""Privacy Concern">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Export Bills &amp; Export LC Application</h3>
+          <p class="project-company"><i class="fa-solid fa-building-columns"></i> Newgen Software Technologies</p>
+          <p class="project-desc">
+            A trade finance application used by banks to process export bills and letters of credit. Manages the complete lifecycle of export transactions — Lodgement, Amendment, Acceptance, Advisory — with approval workflows, transaction tracking, and reporting.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li>RBAC via Spring Security across user roles</li>
+            <li>Full financial transaction lifecycle management</li>
+            <li>BRD/FSD to backend logic translation</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span>
+            <span class="tag">Spring Security</span><span class="tag">Hibernate/JPA</span>
+            <span class="tag">Oracle DB</span><span class="tag">RBAC</span>
+          </div>
+        </article>
+
+        <!-- Project 3: ALLYBOT -->
+        <article class="project-card reveal" aria-label="ALLYBOT hotel booking project">
+          <div class="project-card-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-hotel project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-btn" aria-label="GitHub repository" title=""Privacy Concern">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">ALLYBOT — Hotel Booking Platform</h3>
+          <p class="project-company"><i class="fa-solid fa-building-columns"></i> TechnoJade Solutions</p>
+          <p class="project-desc">
+            A full-featured hotel booking platform allowing users to search hotels, view details, and make reservations. Provides separate user and admin panels for managing hotels, rooms, bookings, and related operations, along with an integrated FAQ chatbot.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li>Separate user &amp; admin role management</li>
+            <li>MySQL query optimization for performance</li>
+            <li>Integrated booking &amp; room management modules</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span>
+            <span class="tag">Hibernate/JPA</span><span class="tag">MySQL</span>
+            <span class="tag">Thymeleaf</span>
+          </div>
+        </article>
+
+      </div><!-- /.projects-grid -->
+    </div>
+  </section>
+
+  <!-- ===== LEARNING & TECH SECTION ===== -->
+  <section id="learning" class="section" aria-labelledby="learn-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// current_learning.md</span>
+        <h2 id="learn-heading" class="section-title">Tech Ecosystem</h2>
+        <p class="section-sub">Technologies I work with and continue to explore</p>
+      </div>
+      <div class="badge-cloud reveal">
+        <span class="tech-badge badge-java"><i class="fa-brands fa-java"></i> Java</span>
+        <span class="tech-badge badge-spring"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+        <span class="tech-badge badge-spring"><i class="fa-solid fa-layer-group"></i> Hibernate/JPA</span>
+        <span class="tech-badge badge-micro"><i class="fa-solid fa-cubes"></i> Microservices</span>
+        <span class="tech-badge badge-docker"><i class="fa-brands fa-docker"></i> Docker</span>
+        <span class="tech-badge badge-k8s"><i class="fa-solid fa-ship"></i> Kubernetes</span>
+        <span class="tech-badge badge-kafka"><i class="fa-solid fa-arrows-rotate"></i> Apache Kafka</span>
+        <!-- <span class="tech-badge badge-aws"><i class="fa-brands fa-aws"></i> AWS</span> -->
+        <span class="tech-badge badge-pg"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+        <span class="tech-badge badge-mysql"><i class="fa-solid fa-database"></i> MySQL</span>
+        <span class="tech-badge badge-oracle"><i class="fa-solid fa-circle-dot"></i> Oracle DB</span>
+        <span class="tech-badge badge-git"><i class="fa-brands fa-git-alt"></i> Git</span>
+        <span class="tech-badge badge-cicd"><i class="fa-solid fa-gears"></i> CI/CD</span>
+        <span class="tech-badge badge-security"><i class="fa-solid fa-shield-halved"></i> Spring Security</span>
+        <span class="tech-badge badge-swagger"><i class="fa-solid fa-file-code"></i> Swagger</span>
+        <span class="tech-badge badge-junit"><i class="fa-solid fa-vial"></i> JUnit / Mockito</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section id="achievements" class="section section-alt" aria-labelledby="ach-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// achievements.log</span>
+        <h2 id="ach-heading" class="section-title">Achievements</h2>
+      </div>
+
+      <div class="achievements-grid">
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-trophy"></i></div>
+          <h3 class="ach-num counter" data-target="3">0</h3>
+          <span class="ach-unit">+ Years</span>
+          <p class="ach-label">Professional Experience</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-landmark"></i></div>
+          <h3 class="ach-num">3</h3>
+          <span class="ach-unit">Domains</span>
+          <p class="ach-label">Fintech · Logistics · Hospitality</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-code-branch"></i></div>
+          <h3 class="ach-num counter" data-target="20">0</h3>
+          <span class="ach-unit">+ APIs</span>
+          <p class="ach-label">Backend APIs Built &amp; Maintained</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 class="ach-num">8.05</h3>
+          <span class="ach-unit">CGPA</span>
+          <p class="ach-label">B.Tech — Sandip University</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3 class="ach-num">RBAC</h3>
+          <span class="ach-unit">Implemented</span>
+          <p class="ach-label">Role-Based Access Control in Banking App</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-brands fa-java"></i></div>
+          <h3 class="ach-num">✓</h3>
+          <span class="ach-unit">Certified</span>
+          <p class="ach-label">Java &amp; Spring Boot — HackerRank</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-database"></i></div>
+          <h3 class="ach-num">✓</h3>
+          <span class="ach-unit">Certified</span>
+          <p class="ach-label">SQL — HackerRank</p>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon-wrap"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3 class="ach-num">✓</h3>
+          <span class="ach-unit">Certified</span>
+          <p class="ach-label">Software Engineer — HackerRank</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">// get_in_touch.http</span>
+        <h2 id="contact-heading" class="section-title">Contact Me</h2>
+        <p class="section-sub">Got a role or project in mind? Let's talk.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <div class="contact-info-item">
+            <i class="fa-solid fa-envelope contact-icon"></i>
+            <div>
+              <span class="ci-label">Email</span>
+              <!-- ✏️ CUSTOMIZE: Update email -->
+              <a href="mailto:vikasroy75638@gmail.com" class="ci-value">vikasroy75638@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fa-solid fa-phone contact-icon"></i>
+            <div>
+              <span class="ci-label">Phone</span>
+              <a href="tel:+917321816076" class="ci-value">+91 7321816076</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fa-solid fa-location-dot contact-icon"></i>
+            <div>
+              <span class="ci-label">Location</span>
+              <span class="ci-value">Noida, Uttar Pradesh, India</span>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-links-wrap">
+            <p class="social-title">Find me on</p>
+            <div class="social-links">
+              <!-- ✏️ CUSTOMIZE: Replace # with your actual profile URLs -->
+              <a href="https://github.com/programmerVikas" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/programmervikas" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <!-- <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LeetCode Profile">
+                <i class="fa-solid fa-code"></i>
+              </a> -->
+              <a href="https://www.hackerrank.com/profile/vikasroy75638" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="HackerRank Profile">
+                <i class="fa-brands fa-hackerrank"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form reveal" id="contactForm" novalidate aria-label="Contact form">
+          <!-- ✏️ CUSTOMIZE: Replace with your EmailJS service/template IDs -->
+          <input type="hidden" id="emailjsServiceId" value="YOUR_SERVICE_ID" />
+          <input type="hidden" id="emailjsTemplateId" value="YOUR_TEMPLATE_ID" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Name <span class="required">*</span></label>
+              <input type="text" id="contactName" name="name" placeholder="Your full name" required autocomplete="name" />
+              <span class="field-error" id="nameError" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email <span class="required">*</span></label>
+              <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required autocomplete="email" />
+              <span class="field-error" id="emailError" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject">Subject <span class="required">*</span></label>
+            <input type="text" id="contactSubject" name="subject" placeholder="e.g. Backend Developer Role at Acme Corp" required />
+            <span class="field-error" id="subjectError" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message <span class="required">*</span></label>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+            <span class="field-error" id="messageError" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+
+          <!-- Form status messages -->
+          <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-bracket">&lt;</span>VK<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p class="footer-tagline">Backend Engineer · Java · Spring Boot · Microservices</p>
+          <div class="social-links">
+            <a href="https://github.com/programmerVikas" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/programmervikas" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <!-- <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LeetCode">
+              <i class="fa-solid fa-code"></i>
+            </a> -->
+            <a href="https://www.hackerrank.com/profile/vikasroy75638" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="HackerRank">
+              <i class="fa-brands fa-hackerrank"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <p class="footer-nav-title">Quick Links</p>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact quick -->
+        <div class="footer-contact">
+          <p class="footer-nav-title">Contact</p>
+          <ul role="list">
+            <li><a href="mailto:vikasroy75638@gmail.com"><i class="fa-solid fa-envelope"></i> vikasroy75638@gmail.com</a></li>
+            <li><a href="tel:+917321816076"><i class="fa-solid fa-phone"></i> +91 7321816076</a></li>
+            <li><span><i class="fa-solid fa-location-dot"></i> Noida, UP, India</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Vikas Kumar Roy. Built with <i class="fa-solid fa-heart accent-heart" aria-label="love"></i> using HTML, CSS &amp; JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- EmailJS SDK (loaded async) -->
+  <!-- ✏️ CUSTOMIZE: Replace YOUR_PUBLIC_KEY with your EmailJS public key -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
